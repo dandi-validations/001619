@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 2010
+By severity:
+  ERROR: 1005
+  WARNING: 670
+  INFO: 335
+By validator:
+  nwbinspector: 1675
+  dandi: 335
+By standard:
+  N/A: 1675
+  DANDI-LAYOUT: 335
