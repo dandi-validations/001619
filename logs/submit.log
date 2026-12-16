@@ -1,0 +1,781 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-16T02:47:37+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-16T02:47:37+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001619 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001619 --output ./derivatives bash './code/run.sh' '.' '001619' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001619/draft/dandiset.yaml?versionId=RxbGqOdVf1hGseGmV1h8CBywVN6djR3n'"...
+2026-12-16T02:47:37+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001619 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL004/sub-DL004_ses-20210309-20210309-211406-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL004/sub-DL004_ses-20210308-20210308-180033-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL004/sub-DL004_ses-20210309-20210309-211406-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL004/sub-DL004_ses-20210310-20210310-141528-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL004/sub-DL004_ses-20210308-20210308-180033-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL004/sub-DL004_ses-20210310-20210310-141528-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL004/sub-DL004_ses-20210311-20210311-202018-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL004/sub-DL004_ses-20210311-20210311-202018-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL005/sub-DL005_ses-20210322-20210322-153541-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL005/sub-DL005_ses-20210322-20210322-153541-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL005/sub-DL005_ses-20210324-20210324-182937-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL005/sub-DL005_ses-20210323-20210323-191704-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL005/sub-DL005_ses-20210323-20210323-191704-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL005/sub-DL005_ses-20210325-20210325-184009-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL005/sub-DL005_ses-20210324-20210324-182937-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL006/sub-DL006_ses-20210331-20210331-165022-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL006/sub-DL006_ses-20210329-20210329-182702-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL006/sub-DL006_ses-20210329-20210329-182702-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL006/sub-DL006_ses-20210330-20210330-162605-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL006/sub-DL006_ses-20210330-20210330-162605-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL007/sub-DL007_ses-20210409-20210409-193158-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL006/sub-DL006_ses-20210331-20210331-165022-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL007/sub-DL007_ses-20210409-20210409-193158-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL006/sub-DL006_ses-20210404-20210404-190316-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL006/sub-DL006_ses-20210404-20210404-190316-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL007/sub-DL007_ses-20210410-20210410-135929-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL007/sub-DL007_ses-20210410-20210410-135929-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL007/sub-DL007_ses-20210412-20210412-202840-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL007/sub-DL007_ses-20210411-20210411-191718-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL007/sub-DL007_ses-20210411-20210411-191718-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL007/sub-DL007_ses-20210412-20210412-202840-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL008/sub-DL008_ses-20210411-20210411-141536-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL008/sub-DL008_ses-20210411-20210411-141536-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL009/sub-DL009_ses-20210418-20210418-183128-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL009/sub-DL009_ses-20210417-20210417-190726-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL009/sub-DL009_ses-20210417-20210417-190726-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL009/sub-DL009_ses-20210418-20210418-183128-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL009/sub-DL009_ses-20210419-20210419-134252-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL010/sub-DL010_ses-20210422-20210422-164432-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL009/sub-DL009_ses-20210419-20210419-134252-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL010/sub-DL010_ses-20210422-20210422-164432-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL009/sub-DL009_ses-20210420-20210420-134905-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL010/sub-DL010_ses-20210423-20210423-181024-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL010/sub-DL010_ses-20210423-20210423-181024-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL010/sub-DL010_ses-20210424-20210424-080828-s9-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL010/sub-DL010_ses-20210424-20210424-080828-s9-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL010/sub-DL010_ses-20210425-20210425-172946-s10-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL011/sub-DL011_ses-20210430-20210430-162529-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL010/sub-DL010_ses-20210425-20210425-172946-s10-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL011/sub-DL011_ses-20210501-20210501-170129-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL011/sub-DL011_ses-20210501-20210501-170129-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL011/sub-DL011_ses-20210430-20210430-162529-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL011/sub-DL011_ses-20210502-20210502-182735-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL011/sub-DL011_ses-20210502-20210502-182735-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL011/sub-DL011_ses-20210503-20210503-152301-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL012/sub-DL012_ses-20210506-20210506-161446-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL012/sub-DL012_ses-20210506-20210506-161446-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL012/sub-DL012_ses-20210507-20210507-121543-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL011/sub-DL011_ses-20210503-20210503-152301-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL012/sub-DL012_ses-20210507-20210507-121543-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL012/sub-DL012_ses-20210508-20210508-193616-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL012/sub-DL012_ses-20210508-20210508-193616-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL014/sub-DL014_ses-20210514-20210514-122757-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL012/sub-DL012_ses-20210509-20210509-184546-s9-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL012/sub-DL012_ses-20210509-20210509-184546-s9-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL014/sub-DL014_ses-20210514-20210514-122757-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL014/sub-DL014_ses-20210515-20210515-185216-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL014/sub-DL014_ses-20210515-20210515-185216-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL014/sub-DL014_ses-20210516-20210516-181146-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL015/sub-DL015_ses-20210521-20210521-134646-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL014/sub-DL014_ses-20210516-20210516-181146-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL015/sub-DL015_ses-20210521-20210521-134646-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL015/sub-DL015_ses-20210523-20210523-193945-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL015/sub-DL015_ses-20210523-20210523-193945-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL015/sub-DL015_ses-20210524-20210524-210314-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL015/sub-DL015_ses-20210525-20210525-162955-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210522-20210522-193959-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL015/sub-DL015_ses-20210524-20210524-210314-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210522-20210522-193959-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210523-20210523-173008-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210523-20210523-173008-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210525-20210525-142851-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210525-20210525-142851-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210524-20210524-185702-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210524-20210524-185702-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210526-20210526-192036-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL016/sub-DL016_ses-20210526-20210526-192036-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210707-20210707-163554-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210708-20210708-145010-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210707-20210707-163554-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210708-20210708-145010-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210710-20210710-185624-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210709-20210709-170615-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210711-20210711-201706-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210709-20210709-170615-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210710-20210710-185624-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210711-20210711-201706-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210712-20210712-140111-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210713-20210713-105904-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210714-20210714-194431-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210713-20210713-105904-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210604-20210604-134932-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210605-20210605-180522-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210605-20210605-180522-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL017/sub-DL017_ses-20210714-20210714-194431-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210604-20210604-134932-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210608-20210608-160542-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210606-20210606-190433-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210606-20210606-190433-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210607-20210607-154829-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL018/sub-DL018_ses-20210608-20210608-160542-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL019/sub-DL019_ses-20210605-20210605-201253-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL019/sub-DL019_ses-20210606-20210606-214820-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL019/sub-DL019_ses-20210607-20210607-204058-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL019/sub-DL019_ses-20210605-20210605-201253-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL019/sub-DL019_ses-20210606-20210606-214820-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL019/sub-DL019_ses-20210607-20210607-204058-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL020/sub-DL020_ses-20210528-20210528-123822-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL020/sub-DL020_ses-20210530-20210530-171839-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL020/sub-DL020_ses-20210528-20210528-123822-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL020/sub-DL020_ses-20210531-20210531-205055-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL020/sub-DL020_ses-20210530-20210530-171839-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL020/sub-DL020_ses-20210601-20210601-161014-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL020/sub-DL020_ses-20210531-20210531-205055-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210527-20210527-154224-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210527-20210527-154224-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL020/sub-DL020_ses-20210601-20210601-161014-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210528-20210528-145202-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210529-20210529-201133-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210528-20210528-145202-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210530-20210530-193546-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210529-20210529-201133-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210530-20210530-193546-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL022/sub-DL022_ses-20210608-20210608-192030-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL022/sub-DL022_ses-20210608-20210608-192030-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210531-20210531-181515-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL021/sub-DL021_ses-20210531-20210531-181515-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL022/sub-DL022_ses-20210609-20210609-171941-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL022/sub-DL022_ses-20210610-20210610-162649-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL022/sub-DL022_ses-20210611-20210611-161641-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL022/sub-DL022_ses-20210610-20210610-162649-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL022/sub-DL022_ses-20210609-20210609-171941-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210609-20210609-193703-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210609-20210609-193703-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210610-20210610-192453-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210610-20210610-192453-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL022/sub-DL022_ses-20210611-20210611-161641-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210611-20210611-181435-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210615-20210615-161714-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210611-20210611-181435-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210614-20210614-174925-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210612-20210612-151747-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210614-20210614-174925-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210615-20210615-161714-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210616-20210616-140611-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210616-20210616-140611-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210615-20210615-142740-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210617-20210617-153855-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL023/sub-DL023_ses-20210617-20210617-153855-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210615-20210615-142740-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210616-20210616-155825-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210618-20210618-152516-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210617-20210617-180836-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210616-20210616-155825-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210617-20210617-180836-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210618-20210618-152516-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210619-20210619-175647-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210619-20210619-175647-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210620-20210620-165743-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210620-20210620-165743-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210621-20210621-133610-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210621-20210621-133610-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210622-20210622-131757-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210622-20210622-131757-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210620-20210620-185057-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210623-20210623-161937-s9-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210620-20210620-185057-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL024/sub-DL024_ses-20210623-20210623-161937-s9-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210621-20210621-150550-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210622-20210622-150251-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210621-20210621-150550-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210622-20210622-150251-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210623-20210623-182148-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210623-20210623-182148-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210626-20210626-175024-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210624-20210624-150601-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210625-20210625-132657-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210624-20210624-150601-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210625-20210625-132657-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210628-20210628-174113-s9-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210626-20210626-175024-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210627-20210627-171222-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210627-20210627-171222-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL025/sub-DL025_ses-20210628-20210628-174113-s9-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210626-20210626-194318-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210624-20210624-123518-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210625-20210625-152756-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210625-20210625-152756-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210624-20210624-123518-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210627-20210627-191710-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210627-20210627-191710-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210626-20210626-194318-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210628-20210628-193921-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210628-20210628-193921-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210630-20210630-152451-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210701-20210701-164102-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210629-20210629-133803-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210630-20210630-152451-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210629-20210629-133803-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210701-20210701-164102-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210702-20210702-151622-s9-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL027/sub-DL027_ses-20210630-20210630-172036-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL027/sub-DL027_ses-20210629-20210629-163349-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL027/sub-DL027_ses-20210629-20210629-163349-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL026/sub-DL026_ses-20210702-20210702-151622-s9-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL027/sub-DL027_ses-20210630-20210630-172036-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL027/sub-DL027_ses-20210701-20210701-183832-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211217-20211217-172936-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL027/sub-DL027_ses-20210701-20210701-183832-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211217-20211217-172936-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211219-20211219-182029-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211218-20211218-165752-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211219-20211219-182029-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211218-20211218-165752-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211220-20211220-113229-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211222-20211222-150854-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211220-20211220-113229-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211221-20211221-151820-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211222-20211222-150854-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211221-20211221-151820-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211223-20211223-160102-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211223-20211223-160102-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211222-20211222-174219-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211222-20211222-174219-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL028/sub-DL028_ses-20211224-20211224-153012-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211224-20211224-175627-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211223-20211223-180749-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211223-20211223-180749-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211225-20211225-175118-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211224-20211224-175627-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211225-20211225-175118-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211231-20211231-171339-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211229-20211229-181921-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211229-20211229-181921-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211231-20211231-171339-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL029/sub-DL029_ses-20211230-20211230-153041-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220104-20220104-210910-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220104-20220104-210910-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220106-20220106-124840-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220107-20220107-120736-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220106-20220106-124840-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220109-20220109-174047-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220105-20220105-134957-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220109-20220109-174047-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220110-20220110-141133-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220111-20220111-131653-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220111-20220111-131653-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220110-20220110-141133-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220112-20220112-133301-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220113-20220113-115659-s9-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220113-20220113-115659-s9-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL030/sub-DL030_ses-20220112-20220112-133301-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220106-20220106-154751-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220107-20220107-142239-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220109-20220109-154303-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220107-20220107-142239-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220109-20220109-154303-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220106-20220106-154751-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220110-20220110-155427-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220111-20220111-150107-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220110-20220110-155427-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220111-20220111-150107-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220112-20220112-160432-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220203-20220203-150448-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220112-20220112-160432-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220113-20220113-135515-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220203-20220203-150448-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL031/sub-DL031_ses-20220113-20220113-135515-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220204-20220204-140213-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220204-20220204-140213-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220206-20220206-120348-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220205-20220205-183841-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220205-20220205-183841-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220206-20220206-120348-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220209-20220209-154753-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220207-20220207-182717-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220207-20220207-182717-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220208-20220208-140250-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220208-20220208-140250-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL032/sub-DL032_ses-20220209-20220209-154753-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220121-20220121-110631-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220121-20220121-110631-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220120-20220120-143431-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220120-20220120-143431-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220122-20220122-104809-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220124-20220124-090906-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220123-20220123-151447-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220123-20220123-151447-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220122-20220122-104809-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220125-20220125-140753-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220126-20220126-112615-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220125-20220125-140753-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220124-20220124-090906-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220126-20220126-112615-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220204-20220204-160613-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220204-20220204-160613-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220127-20220127-121704-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220205-20220205-205500-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL033/sub-DL033_ses-20220127-20220127-121704-s8-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220205-20220205-205500-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220207-20220207-162824-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220207-20220207-162824-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220206-20220206-135606-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220206-20220206-135606-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220208-20220208-155310-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220209-20220209-175313-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220209-20220209-175313-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220210-20220210-122600-s7-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220208-20220208-155310-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220210-20220210-122600-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220215-20220215-153331-s1-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220215-20220215-153331-s1-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL034/sub-DL034_ses-20220211-20220211-130659-s8-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220216-20220216-163932-s2-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220216-20220216-163932-s2-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220217-20220217-115422-s3-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220218-20220218-092900-s4-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220217-20220217-115422-s3-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220221-20220221-152433-s5-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220218-20220218-092900-s4-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220221-20220221-152433-s5-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220222-20220222-155228-s6-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220223-20220223-111912-s7-p2_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220222-20220222-155228-s6-p1_behavior+core.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001619/sub-DL035/sub-DL035_ses-20220223-20220223-111912-s7-p1_behavior+core.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 335)
+Registered 335 of 335 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001619 (--missing-file-content=stream, -J 8) ===
+2026-12-16 02:47:45,632 [    INFO] Validating 335 files
+2026-12-16 02:47:58,773 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:58,801 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:59,048 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:59,052 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:59,068 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:59,158 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:59,593 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:59,857 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:07,365 [    INFO] [1/335] sub-DL030/sub-DL030_ses-20220104-20220104-210910-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:08,964 [    INFO] [2/335] sub-DL030/sub-DL030_ses-20220107-20220107-120736-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:09,092 [    INFO] [3/335] sub-DL030/sub-DL030_ses-20220113-20220113-115659-s9-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:10,025 [    INFO] [4/335] sub-DL030/sub-DL030_ses-20220106-20220106-124840-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:10,262 [    INFO] [5/335] sub-DL030/sub-DL030_ses-20220113-20220113-115659-s9-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:10,450 [    INFO] [6/335] sub-DL030/sub-DL030_ses-20220109-20220109-174047-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:10,563 [    INFO] [7/335] sub-DL030/sub-DL030_ses-20220105-20220105-134957-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:11,134 [    INFO] [8/335] sub-DL030/sub-DL030_ses-20220110-20220110-141133-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:20,186 [    INFO] [9/335] sub-DL030/sub-DL030_ses-20220104-20220104-210910-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:20,645 [    INFO] [10/335] sub-DL030/sub-DL030_ses-20220111-20220111-131653-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:22,284 [    INFO] [11/335] sub-DL030/sub-DL030_ses-20220110-20220110-141133-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:23,474 [    INFO] [12/335] sub-DL030/sub-DL030_ses-20220111-20220111-131653-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:23,511 [    INFO] [13/335] sub-DL030/sub-DL030_ses-20220112-20220112-133301-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:24,113 [    INFO] [14/335] sub-DL030/sub-DL030_ses-20220106-20220106-124840-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:24,714 [    INFO] [15/335] sub-DL030/sub-DL030_ses-20220109-20220109-174047-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:25,657 [    INFO] [16/335] sub-DL030/sub-DL030_ses-20220112-20220112-133301-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:28,786 [    INFO] [17/335] sub-DL007/sub-DL007_ses-20210409-20210409-193158-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:30,397 [    INFO] [18/335] sub-DL007/sub-DL007_ses-20210410-20210410-135929-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:32,223 [    INFO] [19/335] sub-DL007/sub-DL007_ses-20210412-20210412-202840-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:32,448 [    INFO] [20/335] sub-DL007/sub-DL007_ses-20210409-20210409-193158-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:33,069 [    INFO] [21/335] sub-DL007/sub-DL007_ses-20210410-20210410-135929-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:34,384 [    INFO] [22/335] sub-DL007/sub-DL007_ses-20210412-20210412-202840-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:34,624 [    INFO] [23/335] sub-DL007/sub-DL007_ses-20210411-20210411-191718-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:35,755 [    INFO] [24/335] sub-DL007/sub-DL007_ses-20210411-20210411-191718-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:40,283 [    INFO] [25/335] sub-DL014/sub-DL014_ses-20210516-20210516-181146-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:41,521 [    INFO] [26/335] sub-DL014/sub-DL014_ses-20210514-20210514-122757-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:46,076 [    INFO] [27/335] sub-DL014/sub-DL014_ses-20210514-20210514-122757-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:46,118 [    INFO] [28/335] sub-DL014/sub-DL014_ses-20210515-20210515-185216-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:46,455 [    INFO] [29/335] sub-DL014/sub-DL014_ses-20210516-20210516-181146-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:47,590 [    INFO] [30/335] sub-DL014/sub-DL014_ses-20210515-20210515-185216-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:48,163 [    INFO] [31/335] sub-DL026/sub-DL026_ses-20210626-20210626-194318-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:49,987 [    INFO] [32/335] sub-DL026/sub-DL026_ses-20210701-20210701-164102-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:53,374 [    INFO] [33/335] sub-DL026/sub-DL026_ses-20210629-20210629-133803-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:48:55,093 [    INFO] [34/335] sub-DL026/sub-DL026_ses-20210625-20210625-152756-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:55,729 [    INFO] [35/335] sub-DL026/sub-DL026_ses-20210630-20210630-152451-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:48:58,494 [    INFO] [36/335] sub-DL026/sub-DL026_ses-20210626-20210626-194318-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:00,431 [    INFO] [37/335] sub-DL026/sub-DL026_ses-20210625-20210625-152756-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:00,647 [    INFO] [38/335] sub-DL026/sub-DL026_ses-20210630-20210630-152451-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:00,930 [    INFO] [39/335] sub-DL026/sub-DL026_ses-20210628-20210628-193921-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:01,109 [    INFO] [40/335] sub-DL026/sub-DL026_ses-20210702-20210702-151622-s9-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:04,258 [    INFO] [41/335] sub-DL026/sub-DL026_ses-20210627-20210627-191710-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:08,834 [    INFO] [42/335] sub-DL026/sub-DL026_ses-20210624-20210624-123518-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:10,046 [    INFO] [43/335] sub-DL026/sub-DL026_ses-20210629-20210629-133803-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:12,082 [    INFO] [44/335] sub-DL026/sub-DL026_ses-20210702-20210702-151622-s9-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:12,125 [    INFO] [45/335] sub-DL026/sub-DL026_ses-20210627-20210627-191710-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:12,730 [    INFO] [46/335] sub-DL026/sub-DL026_ses-20210624-20210624-123518-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:13,668 [    INFO] [47/335] sub-DL026/sub-DL026_ses-20210701-20210701-164102-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:15,260 [    INFO] [48/335] sub-DL026/sub-DL026_ses-20210628-20210628-193921-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:19,215 [    INFO] [49/335] sub-DL033/sub-DL033_ses-20220125-20220125-140753-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:23,189 [    INFO] [50/335] sub-DL033/sub-DL033_ses-20220121-20220121-110631-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:23,527 [    INFO] [51/335] sub-DL033/sub-DL033_ses-20220126-20220126-112615-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:26,324 [    INFO] [52/335] sub-DL033/sub-DL033_ses-20220124-20220124-090906-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:26,557 [    INFO] [53/335] sub-DL033/sub-DL033_ses-20220125-20220125-140753-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:27,566 [    INFO] [54/335] sub-DL033/sub-DL033_ses-20220120-20220120-143431-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:29,407 [    INFO] [55/335] sub-DL033/sub-DL033_ses-20220123-20220123-151447-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:29,591 [    INFO] [56/335] sub-DL033/sub-DL033_ses-20220121-20220121-110631-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:34,346 [    INFO] [57/335] sub-DL033/sub-DL033_ses-20220127-20220127-121704-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:36,667 [    INFO] [58/335] sub-DL033/sub-DL033_ses-20220120-20220120-143431-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:38,789 [    INFO] [59/335] sub-DL033/sub-DL033_ses-20220126-20220126-112615-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:40,530 [    INFO] [60/335] sub-DL033/sub-DL033_ses-20220122-20220122-104809-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:41,027 [    INFO] [61/335] sub-DL033/sub-DL033_ses-20220122-20220122-104809-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:43,070 [    INFO] [62/335] sub-DL033/sub-DL033_ses-20220123-20220123-151447-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:43,891 [    INFO] [63/335] sub-DL033/sub-DL033_ses-20220127-20220127-121704-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:44,225 [    INFO] [64/335] sub-DL033/sub-DL033_ses-20220124-20220124-090906-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:47,866 [    INFO] [65/335] sub-DL016/sub-DL016_ses-20210526-20210526-192036-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:49,466 [    INFO] [66/335] sub-DL016/sub-DL016_ses-20210526-20210526-192036-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:51,300 [    INFO] [67/335] sub-DL016/sub-DL016_ses-20210523-20210523-173008-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:52,663 [    INFO] [68/335] sub-DL016/sub-DL016_ses-20210524-20210524-185702-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:54,680 [    INFO] [69/335] sub-DL016/sub-DL016_ses-20210522-20210522-193959-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:49:55,062 [    INFO] [70/335] sub-DL016/sub-DL016_ses-20210525-20210525-142851-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:56,182 [    INFO] [71/335] sub-DL016/sub-DL016_ses-20210523-20210523-173008-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:49:57,725 [    INFO] [72/335] sub-DL016/sub-DL016_ses-20210525-20210525-142851-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:00,261 [    INFO] [73/335] sub-DL008/sub-DL008_ses-20210411-20210411-141536-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:00,328 [    INFO] [74/335] sub-DL016/sub-DL016_ses-20210522-20210522-193959-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:01,982 [    INFO] [75/335] sub-DL008/sub-DL008_ses-20210411-20210411-141536-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:05,993 [    INFO] [76/335] sub-DL012/sub-DL012_ses-20210506-20210506-161446-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:06,184 [    INFO] [77/335] sub-DL012/sub-DL012_ses-20210508-20210508-193616-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:08,011 [    INFO] [78/335] sub-DL012/sub-DL012_ses-20210508-20210508-193616-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:09,790 [    INFO] [79/335] sub-DL012/sub-DL012_ses-20210507-20210507-121543-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:11,292 [    INFO] [80/335] sub-DL012/sub-DL012_ses-20210509-20210509-184546-s9-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:11,292 [    INFO] [81/335] sub-DL012/sub-DL012_ses-20210509-20210509-184546-s9-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:22,840 [    INFO] [82/335] sub-DL016/sub-DL016_ses-20210524-20210524-185702-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:33,966 [    INFO] [83/335] sub-DL012/sub-DL012_ses-20210507-20210507-121543-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:35,180 [    INFO] [84/335] sub-DL034/sub-DL034_ses-20220208-20220208-155310-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:35,926 [    INFO] [85/335] sub-DL012/sub-DL012_ses-20210506-20210506-161446-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:36,232 [    INFO] [86/335] sub-DL034/sub-DL034_ses-20220206-20220206-135606-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:36,353 [    INFO] [87/335] sub-DL034/sub-DL034_ses-20220207-20220207-162824-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:37,038 [    INFO] [88/335] sub-DL034/sub-DL034_ses-20220205-20220205-205500-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:37,090 [    INFO] [89/335] sub-DL034/sub-DL034_ses-20220209-20220209-175313-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:37,718 [    INFO] [90/335] sub-DL034/sub-DL034_ses-20220204-20220204-160613-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:48,371 [    INFO] [91/335] sub-DL034/sub-DL034_ses-20220209-20220209-175313-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:49,262 [    INFO] [92/335] sub-DL034/sub-DL034_ses-20220210-20220210-122600-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:49,364 [    INFO] [93/335] sub-DL034/sub-DL034_ses-20220210-20220210-122600-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:49,659 [    INFO] [94/335] sub-DL034/sub-DL034_ses-20220205-20220205-205500-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:50,472 [    INFO] [95/335] sub-DL034/sub-DL034_ses-20220211-20220211-130659-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:50,523 [    INFO] [96/335] sub-DL034/sub-DL034_ses-20220208-20220208-155310-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:50:50,718 [    INFO] [97/335] sub-DL034/sub-DL034_ses-20220204-20220204-160613-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:50:51,824 [    INFO] [98/335] sub-DL034/sub-DL034_ses-20220206-20220206-135606-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:00,495 [    INFO] [99/335] sub-DL024/sub-DL024_ses-20210621-20210621-133610-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:00,629 [    INFO] [100/335] sub-DL024/sub-DL024_ses-20210615-20210615-142740-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:01,314 [    INFO] [101/335] sub-DL034/sub-DL034_ses-20220207-20220207-162824-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:01,409 [    INFO] [102/335] sub-DL024/sub-DL024_ses-20210619-20210619-175647-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:01,834 [    INFO] [103/335] sub-DL024/sub-DL024_ses-20210619-20210619-175647-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:02,057 [    INFO] [104/335] sub-DL024/sub-DL024_ses-20210616-20210616-155825-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:02,590 [    INFO] [105/335] sub-DL024/sub-DL024_ses-20210620-20210620-165743-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:02,677 [    INFO] [106/335] sub-DL024/sub-DL024_ses-20210617-20210617-180836-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:08,895 [    INFO] [107/335] sub-DL024/sub-DL024_ses-20210615-20210615-142740-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:10,721 [    INFO] [108/335] sub-DL024/sub-DL024_ses-20210621-20210621-133610-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:12,737 [    INFO] [109/335] sub-DL024/sub-DL024_ses-20210618-20210618-152516-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:13,873 [    INFO] [110/335] sub-DL024/sub-DL024_ses-20210622-20210622-131757-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:14,045 [    INFO] [111/335] sub-DL024/sub-DL024_ses-20210617-20210617-180836-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:14,770 [    INFO] [112/335] sub-DL024/sub-DL024_ses-20210616-20210616-155825-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:15,473 [    INFO] [113/335] sub-DL024/sub-DL024_ses-20210620-20210620-165743-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:16,076 [    INFO] [114/335] sub-DL024/sub-DL024_ses-20210623-20210623-161937-s9-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:22,467 [    INFO] [115/335] sub-DL024/sub-DL024_ses-20210622-20210622-131757-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:22,989 [    INFO] [116/335] sub-DL024/sub-DL024_ses-20210618-20210618-152516-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:23,327 [    INFO] [117/335] sub-DL024/sub-DL024_ses-20210623-20210623-161937-s9-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:26,180 [    INFO] [118/335] sub-DL018/sub-DL018_ses-20210604-20210604-134932-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:28,562 [    INFO] [119/335] sub-DL018/sub-DL018_ses-20210604-20210604-134932-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:28,709 [    INFO] [120/335] sub-DL018/sub-DL018_ses-20210605-20210605-180522-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:28,971 [    INFO] [121/335] sub-DL018/sub-DL018_ses-20210605-20210605-180522-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:29,790 [    INFO] [122/335] sub-DL018/sub-DL018_ses-20210606-20210606-190433-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:36,247 [    INFO] [123/335] sub-DL018/sub-DL018_ses-20210606-20210606-190433-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:36,569 [    INFO] [124/335] sub-DL018/sub-DL018_ses-20210607-20210607-154829-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:38,478 [    INFO] [125/335] sub-DL018/sub-DL018_ses-20210608-20210608-160542-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:41,197 [    INFO] [126/335] sub-DL018/sub-DL018_ses-20210608-20210608-160542-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:41,315 [    INFO] [127/335] sub-DL005/sub-DL005_ses-20210324-20210324-182937-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:42,640 [    INFO] [128/335] sub-DL005/sub-DL005_ses-20210323-20210323-191704-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:42,862 [    INFO] [129/335] sub-DL005/sub-DL005_ses-20210325-20210325-184009-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:43,378 [    INFO] [130/335] sub-DL005/sub-DL005_ses-20210322-20210322-153541-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:49,021 [    INFO] [131/335] sub-DL005/sub-DL005_ses-20210323-20210323-191704-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:49,645 [    INFO] [132/335] sub-DL005/sub-DL005_ses-20210324-20210324-182937-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:50,762 [    INFO] [133/335] sub-DL005/sub-DL005_ses-20210322-20210322-153541-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:51,990 [    INFO] [134/335] sub-DL009/sub-DL009_ses-20210418-20210418-183128-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:53,086 [    INFO] [135/335] sub-DL009/sub-DL009_ses-20210417-20210417-190726-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:53,141 [    INFO] [136/335] sub-DL009/sub-DL009_ses-20210419-20210419-134252-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:54,335 [    INFO] [137/335] sub-DL009/sub-DL009_ses-20210419-20210419-134252-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:56,363 [    INFO] [138/335] sub-DL009/sub-DL009_ses-20210420-20210420-134905-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:51:58,785 [    INFO] [139/335] sub-DL009/sub-DL009_ses-20210417-20210417-190726-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:51:59,129 [    INFO] [140/335] sub-DL009/sub-DL009_ses-20210418-20210418-183128-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:03,509 [    INFO] [141/335] sub-DL028/sub-DL028_ses-20211222-20211222-150854-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:04,340 [    INFO] [142/335] sub-DL028/sub-DL028_ses-20211217-20211217-172936-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:06,158 [    INFO] [143/335] sub-DL028/sub-DL028_ses-20211220-20211220-113229-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:07,078 [    INFO] [144/335] sub-DL028/sub-DL028_ses-20211218-20211218-165752-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:08,098 [    INFO] [145/335] sub-DL028/sub-DL028_ses-20211224-20211224-153012-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:10,577 [    INFO] [146/335] sub-DL028/sub-DL028_ses-20211218-20211218-165752-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:11,145 [    INFO] [147/335] sub-DL028/sub-DL028_ses-20211219-20211219-182029-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:11,668 [    INFO] [148/335] sub-DL028/sub-DL028_ses-20211219-20211219-182029-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:16,532 [    INFO] [149/335] sub-DL028/sub-DL028_ses-20211221-20211221-151820-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:16,914 [    INFO] [150/335] sub-DL028/sub-DL028_ses-20211223-20211223-160102-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:18,562 [    INFO] [151/335] sub-DL028/sub-DL028_ses-20211220-20211220-113229-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:20,236 [    INFO] [152/335] sub-DL028/sub-DL028_ses-20211221-20211221-151820-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:21,778 [    INFO] [153/335] sub-DL023/sub-DL023_ses-20210615-20210615-161714-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:21,960 [    INFO] [154/335] sub-DL028/sub-DL028_ses-20211223-20211223-160102-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:23,958 [    INFO] [155/335] sub-DL028/sub-DL028_ses-20211222-20211222-150854-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:24,073 [    INFO] [156/335] sub-DL028/sub-DL028_ses-20211217-20211217-172936-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:24,443 [    INFO] [157/335] sub-DL023/sub-DL023_ses-20210614-20210614-174925-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:26,370 [    INFO] [158/335] sub-DL023/sub-DL023_ses-20210615-20210615-161714-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:27,676 [    INFO] [159/335] sub-DL023/sub-DL023_ses-20210612-20210612-151747-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:31,524 [    INFO] [160/335] sub-DL023/sub-DL023_ses-20210611-20210611-181435-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:32,272 [    INFO] [161/335] sub-DL023/sub-DL023_ses-20210616-20210616-140611-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:33,696 [    INFO] [162/335] sub-DL023/sub-DL023_ses-20210617-20210617-153855-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:34,968 [    INFO] [163/335] sub-DL023/sub-DL023_ses-20210616-20210616-140611-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:35,239 [    INFO] [164/335] sub-DL023/sub-DL023_ses-20210609-20210609-193703-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:35,731 [    INFO] [165/335] sub-DL023/sub-DL023_ses-20210617-20210617-153855-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:36,082 [    INFO] [166/335] sub-DL023/sub-DL023_ses-20210614-20210614-174925-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:37,830 [    INFO] [167/335] sub-DL023/sub-DL023_ses-20210611-20210611-181435-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:43,035 [    INFO] [168/335] sub-DL023/sub-DL023_ses-20210610-20210610-192453-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:43,552 [    INFO] [169/335] sub-DL023/sub-DL023_ses-20210609-20210609-193703-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:45,498 [    INFO] [170/335] sub-DL023/sub-DL023_ses-20210610-20210610-192453-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:48,960 [    INFO] [171/335] sub-DL027/sub-DL027_ses-20210701-20210701-183832-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:49,219 [    INFO] [172/335] sub-DL027/sub-DL027_ses-20210630-20210630-172036-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:49,765 [    INFO] [173/335] sub-DL027/sub-DL027_ses-20210701-20210701-183832-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:51,803 [    INFO] [174/335] sub-DL027/sub-DL027_ses-20210630-20210630-172036-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:52,377 [    INFO] [175/335] sub-DL027/sub-DL027_ses-20210629-20210629-163349-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:57,406 [    INFO] [176/335] sub-DL015/sub-DL015_ses-20210524-20210524-210314-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:52:58,181 [    INFO] [177/335] sub-DL015/sub-DL015_ses-20210523-20210523-193945-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:52:58,228 [    INFO] [178/335] sub-DL027/sub-DL027_ses-20210629-20210629-163349-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:01,820 [    INFO] [179/335] sub-DL015/sub-DL015_ses-20210521-20210521-134646-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:02,404 [    INFO] [180/335] sub-DL015/sub-DL015_ses-20210525-20210525-162955-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:02,425 [    INFO] [181/335] sub-DL015/sub-DL015_ses-20210523-20210523-193945-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:03,895 [    INFO] [182/335] sub-DL015/sub-DL015_ses-20210521-20210521-134646-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:06,158 [    INFO] [183/335] sub-DL015/sub-DL015_ses-20210524-20210524-210314-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:10,158 [    INFO] [184/335] sub-DL031/sub-DL031_ses-20220112-20220112-160432-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:11,447 [    INFO] [185/335] sub-DL031/sub-DL031_ses-20220111-20220111-150107-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:12,066 [    INFO] [186/335] sub-DL031/sub-DL031_ses-20220110-20220110-155427-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:15,912 [    INFO] [187/335] sub-DL031/sub-DL031_ses-20220113-20220113-135515-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:16,198 [    INFO] [188/335] sub-DL031/sub-DL031_ses-20220113-20220113-135515-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:17,189 [    INFO] [189/335] sub-DL031/sub-DL031_ses-20220110-20220110-155427-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:17,319 [    INFO] [190/335] sub-DL031/sub-DL031_ses-20220111-20220111-150107-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:19,293 [    INFO] [191/335] sub-DL031/sub-DL031_ses-20220107-20220107-142239-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:23,596 [    INFO] [192/335] sub-DL031/sub-DL031_ses-20220112-20220112-160432-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:25,057 [    INFO] [193/335] sub-DL031/sub-DL031_ses-20220109-20220109-154303-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:25,169 [    INFO] [194/335] sub-DL031/sub-DL031_ses-20220109-20220109-154303-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:29,030 [    INFO] [195/335] sub-DL025/sub-DL025_ses-20210626-20210626-175024-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:31,048 [    INFO] [196/335] sub-DL031/sub-DL031_ses-20220107-20220107-142239-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:31,064 [    INFO] [197/335] sub-DL031/sub-DL031_ses-20220106-20220106-154751-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:31,508 [    INFO] [198/335] sub-DL025/sub-DL025_ses-20210621-20210621-150550-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:31,547 [    INFO] [199/335] sub-DL031/sub-DL031_ses-20220106-20220106-154751-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:37,196 [    INFO] [200/335] sub-DL025/sub-DL025_ses-20210620-20210620-185057-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:37,486 [    INFO] [201/335] sub-DL025/sub-DL025_ses-20210626-20210626-175024-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:37,945 [    INFO] [202/335] sub-DL025/sub-DL025_ses-20210624-20210624-150601-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:41,259 [    INFO] [203/335] sub-DL025/sub-DL025_ses-20210627-20210627-171222-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:43,378 [    INFO] [204/335] sub-DL025/sub-DL025_ses-20210628-20210628-174113-s9-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:44,316 [    INFO] [205/335] sub-DL025/sub-DL025_ses-20210623-20210623-182148-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:44,332 [    INFO] [206/335] sub-DL025/sub-DL025_ses-20210622-20210622-150251-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:45,248 [    INFO] [207/335] sub-DL025/sub-DL025_ses-20210628-20210628-174113-s9-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:50,135 [    INFO] [208/335] sub-DL025/sub-DL025_ses-20210624-20210624-150601-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:51,666 [    INFO] [209/335] sub-DL025/sub-DL025_ses-20210620-20210620-185057-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:51,764 [    INFO] [210/335] sub-DL025/sub-DL025_ses-20210625-20210625-132657-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:54,587 [    INFO] [211/335] sub-DL025/sub-DL025_ses-20210622-20210622-150251-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:55,860 [    INFO] [212/335] sub-DL025/sub-DL025_ses-20210627-20210627-171222-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:56,622 [    INFO] [213/335] sub-DL025/sub-DL025_ses-20210621-20210621-150550-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:53:57,997 [    INFO] [214/335] sub-DL025/sub-DL025_ses-20210625-20210625-132657-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:53:58,579 [    INFO] [215/335] sub-DL025/sub-DL025_ses-20210623-20210623-182148-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:04,055 [    INFO] [216/335] sub-DL032/sub-DL032_ses-20220203-20220203-150448-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:04,324 [    INFO] [217/335] sub-DL032/sub-DL032_ses-20220204-20220204-140213-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:05,953 [    INFO] [218/335] sub-DL032/sub-DL032_ses-20220208-20220208-140250-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:08,557 [    INFO] [219/335] sub-DL032/sub-DL032_ses-20220205-20220205-183841-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:09,319 [    INFO] [220/335] sub-DL032/sub-DL032_ses-20220209-20220209-154753-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:11,433 [    INFO] [221/335] sub-DL032/sub-DL032_ses-20220205-20220205-183841-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:11,711 [    INFO] [222/335] sub-DL032/sub-DL032_ses-20220207-20220207-182717-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:11,997 [    INFO] [223/335] sub-DL032/sub-DL032_ses-20220206-20220206-120348-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:19,391 [    INFO] [224/335] sub-DL032/sub-DL032_ses-20220207-20220207-182717-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:19,438 [    INFO] [225/335] sub-DL032/sub-DL032_ses-20220209-20220209-154753-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:20,451 [    INFO] [226/335] sub-DL032/sub-DL032_ses-20220206-20220206-120348-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:21,741 [    INFO] [227/335] sub-DL032/sub-DL032_ses-20220203-20220203-150448-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:23,434 [    INFO] [228/335] sub-DL032/sub-DL032_ses-20220208-20220208-140250-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:25,438 [    INFO] [229/335] sub-DL011/sub-DL011_ses-20210502-20210502-182735-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:25,543 [    INFO] [230/335] sub-DL032/sub-DL032_ses-20220204-20220204-140213-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:25,694 [    INFO] [231/335] sub-DL011/sub-DL011_ses-20210503-20210503-152301-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:30,601 [    INFO] [232/335] sub-DL011/sub-DL011_ses-20210501-20210501-170129-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:33,343 [    INFO] [233/335] sub-DL011/sub-DL011_ses-20210501-20210501-170129-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:34,836 [    INFO] [234/335] sub-DL011/sub-DL011_ses-20210503-20210503-152301-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:34,894 [    INFO] [235/335] sub-DL011/sub-DL011_ses-20210430-20210430-162529-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:36,465 [    INFO] [236/335] sub-DL011/sub-DL011_ses-20210430-20210430-162529-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:37,988 [    INFO] [237/335] sub-DL011/sub-DL011_ses-20210502-20210502-182735-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:38,701 [    INFO] [238/335] sub-DL029/sub-DL029_ses-20211225-20211225-175118-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:40,663 [    INFO] [239/335] sub-DL029/sub-DL029_ses-20211222-20211222-174219-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:43,493 [    INFO] [240/335] sub-DL029/sub-DL029_ses-20211231-20211231-171339-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:45,859 [    INFO] [241/335] sub-DL029/sub-DL029_ses-20211223-20211223-180749-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:48,191 [    INFO] [242/335] sub-DL029/sub-DL029_ses-20211225-20211225-175118-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:48,191 [    INFO] [243/335] sub-DL029/sub-DL029_ses-20211222-20211222-174219-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:50,014 [    INFO] [244/335] sub-DL029/sub-DL029_ses-20211223-20211223-180749-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:50,760 [    INFO] [245/335] sub-DL029/sub-DL029_ses-20211230-20211230-153041-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:52,579 [    INFO] [246/335] sub-DL029/sub-DL029_ses-20211229-20211229-181921-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:54:53,117 [    INFO] [247/335] sub-DL029/sub-DL029_ses-20211229-20211229-181921-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:55,928 [    INFO] [248/335] sub-DL029/sub-DL029_ses-20211231-20211231-171339-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:59,607 [    INFO] [249/335] sub-DL010/sub-DL010_ses-20210424-20210424-080828-s9-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:54:59,885 [    INFO] [250/335] sub-DL029/sub-DL029_ses-20211224-20211224-175627-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:01,412 [    INFO] [251/335] sub-DL029/sub-DL029_ses-20211224-20211224-175627-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:01,934 [    INFO] [252/335] sub-DL010/sub-DL010_ses-20210423-20210423-181024-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:02,265 [    INFO] [253/335] sub-DL010/sub-DL010_ses-20210425-20210425-172946-s10-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:02,672 [    INFO] [254/335] sub-DL010/sub-DL010_ses-20210424-20210424-080828-s9-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:03,344 [    INFO] [255/335] sub-DL010/sub-DL010_ses-20210423-20210423-181024-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:09,127 [    INFO] [256/335] sub-DL010/sub-DL010_ses-20210422-20210422-164432-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:09,480 [    INFO] [257/335] sub-DL010/sub-DL010_ses-20210422-20210422-164432-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:10,272 [    INFO] [258/335] sub-DL010/sub-DL010_ses-20210425-20210425-172946-s10-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:14,630 [    INFO] [259/335] sub-DL035/sub-DL035_ses-20220216-20220216-163932-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:15,699 [    INFO] [260/335] sub-DL035/sub-DL035_ses-20220215-20220215-153331-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:15,801 [    INFO] [261/335] sub-DL035/sub-DL035_ses-20220217-20220217-115422-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:16,876 [    INFO] [262/335] sub-DL035/sub-DL035_ses-20220217-20220217-115422-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:16,946 [    INFO] [263/335] sub-DL035/sub-DL035_ses-20220221-20220221-152433-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:22,671 [    INFO] [264/335] sub-DL035/sub-DL035_ses-20220218-20220218-092900-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:23,874 [    INFO] [265/335] sub-DL035/sub-DL035_ses-20220223-20220223-111912-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:24,480 [    INFO] [266/335] sub-DL035/sub-DL035_ses-20220215-20220215-153331-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:28,606 [    INFO] [267/335] sub-DL035/sub-DL035_ses-20220221-20220221-152433-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:30,482 [    INFO] [268/335] sub-DL035/sub-DL035_ses-20220216-20220216-163932-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:30,797 [    INFO] [269/335] sub-DL035/sub-DL035_ses-20220223-20220223-111912-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:30,798 [    INFO] [270/335] sub-DL035/sub-DL035_ses-20220222-20220222-155228-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:32,677 [    INFO] [271/335] sub-DL035/sub-DL035_ses-20220218-20220218-092900-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:38,616 [    INFO] [272/335] sub-DL035/sub-DL035_ses-20220222-20220222-155228-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:39,214 [    INFO] [273/335] sub-DL021/sub-DL021_ses-20210530-20210530-193546-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:40,867 [    INFO] [274/335] sub-DL021/sub-DL021_ses-20210528-20210528-145202-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:41,485 [    INFO] [275/335] sub-DL021/sub-DL021_ses-20210531-20210531-181515-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:44,505 [    INFO] [276/335] sub-DL021/sub-DL021_ses-20210528-20210528-145202-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:45,061 [    INFO] [277/335] sub-DL021/sub-DL021_ses-20210529-20210529-201133-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:46,516 [    INFO] [278/335] sub-DL021/sub-DL021_ses-20210527-20210527-154224-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:46,993 [    INFO] [279/335] sub-DL021/sub-DL021_ses-20210530-20210530-193546-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:51,782 [    INFO] [280/335] sub-DL021/sub-DL021_ses-20210529-20210529-201133-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:55,651 [    INFO] [281/335] sub-DL021/sub-DL021_ses-20210531-20210531-181515-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:56,071 [    INFO] [282/335] sub-DL021/sub-DL021_ses-20210527-20210527-154224-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:56,124 [    INFO] [283/335] sub-DL019/sub-DL019_ses-20210605-20210605-201253-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:58,687 [    INFO] [284/335] sub-DL019/sub-DL019_ses-20210606-20210606-214820-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:55:59,883 [    INFO] [285/335] sub-DL019/sub-DL019_ses-20210607-20210607-204058-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:55:59,947 [    INFO] [286/335] sub-DL019/sub-DL019_ses-20210606-20210606-214820-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:00,441 [    INFO] [287/335] sub-DL019/sub-DL019_ses-20210607-20210607-204058-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:05,015 [    INFO] [288/335] sub-DL019/sub-DL019_ses-20210605-20210605-201253-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:06,833 [    INFO] [289/335] sub-DL004/sub-DL004_ses-20210311-20210311-202018-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:07,539 [    INFO] [290/335] sub-DL004/sub-DL004_ses-20210308-20210308-180033-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:08,009 [    INFO] [291/335] sub-DL004/sub-DL004_ses-20210310-20210310-141528-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:09,701 [    INFO] [292/335] sub-DL004/sub-DL004_ses-20210309-20210309-211406-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:10,044 [    INFO] [293/335] sub-DL004/sub-DL004_ses-20210309-20210309-211406-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:11,192 [    INFO] [294/335] sub-DL004/sub-DL004_ses-20210308-20210308-180033-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:13,362 [    INFO] [295/335] sub-DL004/sub-DL004_ses-20210311-20210311-202018-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:17,042 [    INFO] [296/335] sub-DL004/sub-DL004_ses-20210310-20210310-141528-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:17,286 [    INFO] [297/335] sub-DL022/sub-DL022_ses-20210611-20210611-161641-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:19,307 [    INFO] [298/335] sub-DL022/sub-DL022_ses-20210610-20210610-162649-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:21,669 [    INFO] [299/335] sub-DL022/sub-DL022_ses-20210608-20210608-192030-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:22,134 [    INFO] [300/335] sub-DL022/sub-DL022_ses-20210608-20210608-192030-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:22,331 [    INFO] [301/335] sub-DL022/sub-DL022_ses-20210611-20210611-161641-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:25,932 [    INFO] [302/335] sub-DL022/sub-DL022_ses-20210609-20210609-171941-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:28,520 [    INFO] [303/335] sub-DL022/sub-DL022_ses-20210610-20210610-162649-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:29,234 [    INFO] [304/335] sub-DL022/sub-DL022_ses-20210609-20210609-171941-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:30,044 [    INFO] [305/335] sub-DL020/sub-DL020_ses-20210601-20210601-161014-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:32,276 [    INFO] [306/335] sub-DL020/sub-DL020_ses-20210601-20210601-161014-s6-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:34,594 [    INFO] [307/335] sub-DL020/sub-DL020_ses-20210530-20210530-171839-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:37,462 [    INFO] [308/335] sub-DL020/sub-DL020_ses-20210528-20210528-123822-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:37,601 [    INFO] [309/335] sub-DL020/sub-DL020_ses-20210531-20210531-205055-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:38,349 [    INFO] [310/335] sub-DL020/sub-DL020_ses-20210528-20210528-123822-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:40,914 [    INFO] [311/335] sub-DL020/sub-DL020_ses-20210530-20210530-171839-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:42,935 [    INFO] [312/335] sub-DL020/sub-DL020_ses-20210531-20210531-205055-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:44,189 [    INFO] [313/335] sub-DL006/sub-DL006_ses-20210404-20210404-190316-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:44,603 [    INFO] [314/335] sub-DL006/sub-DL006_ses-20210331-20210331-165022-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:48,308 [    INFO] [315/335] sub-DL006/sub-DL006_ses-20210330-20210330-162605-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:49,877 [    INFO] [316/335] sub-DL006/sub-DL006_ses-20210404-20210404-190316-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:51,714 [    INFO] [317/335] sub-DL006/sub-DL006_ses-20210330-20210330-162605-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:52,356 [    INFO] [318/335] sub-DL006/sub-DL006_ses-20210331-20210331-165022-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:54,605 [    INFO] [319/335] sub-DL006/sub-DL006_ses-20210329-20210329-182702-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:56:56,448 [    INFO] [320/335] sub-DL006/sub-DL006_ses-20210329-20210329-182702-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:58,278 [    INFO] [321/335] sub-DL017/sub-DL017_ses-20210711-20210711-201706-s5-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:56:58,431 [    INFO] [322/335] sub-DL017/sub-DL017_ses-20210714-20210714-194431-s8-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:57:02,043 [    INFO] [323/335] sub-DL017/sub-DL017_ses-20210708-20210708-145010-s2-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:57:03,355 [    INFO] [324/335] sub-DL017/sub-DL017_ses-20210713-20210713-105904-s7-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:57:05,555 [    INFO] [325/335] sub-DL017/sub-DL017_ses-20210713-20210713-105904-s7-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:57:06,774 [    INFO] [326/335] sub-DL017/sub-DL017_ses-20210707-20210707-163554-s1-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:57:07,006 [    INFO] [327/335] sub-DL017/sub-DL017_ses-20210712-20210712-140111-s6-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:57:08,306 [    INFO] [328/335] sub-DL017/sub-DL017_ses-20210710-20210710-185624-s4-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:57:09,075 [    INFO] [329/335] sub-DL017/sub-DL017_ses-20210707-20210707-163554-s1-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:57:10,507 [    INFO] [330/335] sub-DL017/sub-DL017_ses-20210709-20210709-170615-s3-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:57:13,699 [    INFO] [331/335] sub-DL017/sub-DL017_ses-20210710-20210710-185624-s4-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:57:16,210 [    INFO] [332/335] sub-DL017/sub-DL017_ses-20210708-20210708-145010-s2-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:57:17,372 [    INFO] [333/335] sub-DL017/sub-DL017_ses-20210709-20210709-170615-s3-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:57:18,287 [    INFO] [334/335] sub-DL017/sub-DL017_ses-20210711-20210711-201706-s5-p2_behavior+core.nwb: 5 issues
+2026-12-16 02:57:19,514 [    INFO] [335/335] sub-DL017/sub-DL017_ses-20210714-20210714-194431-s8-p1_behavior+core.nwb: 5 issues
+2026-12-16 02:57:20,806 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 2010
+By severity:
+  ERROR: 1005
+  WARNING: 670
+  INFO: 335
+By validator:
+  nwbinspector: 1675
+  dandi: 335
+By standard:
+  N/A: 1675
+  DANDI-LAYOUT: 335
+2026-12-16 02:57:20,808 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.47.42Z-4066.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-16 02:57:21,622 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.57.21Z-77264.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001619/001619/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001619/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-16T02:57:25+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001619 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001619 --output ./derivatives bash './code/run.sh' '.' '001619' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001619/draft/dandiset.yaml?versionId=RxbGqOdVf1hGseGmV1h8CBywVN6djR3n'
+Log files location: ./logs/duct_
+Wall Clock Time: 588.123 sec
+Memory Peak Usage (RSS): 9.3 GB
+Memory Average Usage (RSS): 5.4 GB
+Virtual Memory Peak Usage (VSZ): 4.4 TB
+Virtual Memory Average Usage (VSZ): 210.4 GB
+Memory Peak Percentage: 54.80%
+Memory Average Percentage: 31.44%
+CPU Peak Usage: 524.90%
+Average CPU Usage: 282.04%
+
